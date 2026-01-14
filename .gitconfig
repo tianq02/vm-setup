@@ -1,8 +1,3 @@
 [user]
-    email = tianq02@vm.local
+    email = tianq02@noreply.localhost
     name = tianq02
-
-[includeIf "hasconfig:remote.*.url:*git.tianq02.top*"]
-    [user]
-        name = tianq02
-        email = e84atfy4@anonaddy.me
