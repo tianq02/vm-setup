@@ -17,6 +17,10 @@ else
   fi
 fi
 
+# Untar only the wstunnel binary using a wildcard for the archive name
+# this assumes the tarball contains the wstunnel file at its top level
+tar -xzf wstunnel_*_linux_amd64.tar.gz wstunnel -C .
+
 # Copy wstunnel to the installation directory
 cp wstunnel "$INSTALL_DIR"
 chmod +x "$INSTALL_DIR/wstunnel"
@@ -34,6 +38,18 @@ fi
 if ! grep -qFf .ssh/authorized_keys ~/.ssh/authorized_keys 2>/dev/null; then
   cat .ssh/authorized_keys >> ~/.ssh/authorized_keys
 fi
+
+# Copy SSH public keys if not already present
+# for key in .ssh/*.pub; do
+#   [ -e "$key" ] || continue
+#   key_name=$(basename "$key")
+#   if [ ! -f "$HOME/.ssh/$key_name" ]; then
+#     cp "$key" "$HOME/.ssh/"
+#   fi
+# done
+
+# Copy SSH public keys, simply cp and overwrite
+cp .ssh/*.pub ~/.ssh/
 
 # Append Git config if not already present
 if ! grep -qFf .gitconfig ~/.gitconfig 2>/dev/null; then

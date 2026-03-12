@@ -2,11 +2,11 @@
 # pip install pysocks
 # ssh [user@host] -R 7890:127.0.0.1:7890
 
-[http]
-    proxy = socks5://127.0.0.1:7890
+# [http]
+#     proxy = socks5://127.0.0.1:7890
 
-[https]
-    proxy = socks5://127.0.0.1:7890
+# [https]
+#     proxy = socks5://127.0.0.1:7890
 
 [user]
     email = tianq02@noreply.localhost
