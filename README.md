@@ -8,15 +8,17 @@
 
 这个仓库中放着示例ssh和git配置，如果使用了JB系列IDE远程开发，还能在git中用本地ssh密钥
 
+> edit: 使用ssh -A xxx@xxx，结合本地的ssh-agent即可实现远程主机ssh连接git服务
+
 ## 怎么用？
 
 1. 在随便哪一家云计算服务商开个容器
 2. 下载解压运行（root）
 
 ```bash
+cd /dev/shm
 wget tianq02.top/setup.tar
 tar -xf setup.tar
-mv setup.tar setup/
 cd setup
 bash setup.sh
 ```
