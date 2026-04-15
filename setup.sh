@@ -57,5 +57,8 @@ if ! grep -qFf .gitconfig ~/.gitconfig 2>/dev/null; then
 fi
 
 # Set appropriate permissions for sensitive files
-chmod 600 ~/.ssh/config ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/config ~/.ssh/authorized_keys ~/.ssh/*.pub
 
+# (optional) set hf cache path
+export HF_ENDPOINT="https://hf-mirror.com"
+export HF_HOME="/root/autodl-shared/hf_cache" # mapped to /autodl/shared/$user_id/hf_cache
