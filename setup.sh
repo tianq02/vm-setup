@@ -56,6 +56,8 @@ if ! grep -qFf .gitconfig ~/.gitconfig 2>/dev/null; then
   cat .gitconfig >> ~/.gitconfig
 fi
 
+cp .gitsigners ~/.gitsigners
+
 # Set appropriate permissions for sensitive files
 chmod 600 ~/.ssh/config ~/.ssh/authorized_keys ~/.ssh/*.pub
 
