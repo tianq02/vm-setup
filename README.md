@@ -26,3 +26,13 @@ bash setup.sh
 ## 有关openbayes
 
 这傻逼玩意特爱清系统盘，每次启动都要跑一遍
+
+## 有关git commit签名
+
+见 https://www.meziantou.net/signing-commits-in-git-using-ssh-keys-on-windows.htm
+
+```bash
+git commit -S -m "commit with signature"
+git verify-commit <sha256>
+git log --show-signature -1
+```

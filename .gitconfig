@@ -11,3 +11,17 @@
 [user]
     email = tianq02@noreply.localhost
     name = tianq02
+    signingkey = ~/.ssh/id_vw_sign.pub
+
+# git for windows have some issues with ssh-agent, use system default openssh instead
+#[core] # uncomment on Windows with ssh-agent
+#        sshCommand = C:/Windows/System32/OpenSSH/ssh.exe # uncomment on Windows with ssh-agent
+[gpg]
+        format = ssh
+[gpg "ssh"]
+#        program = C:/Windows/System32/OpenSSH/ssh-keygen.exe # uncomment on Windows with ssh-agent
+        allowedSignersFile = ~/.gitsigners
+[commit]
+        gpgsign = true
+[tag]
+        gpgsign = true

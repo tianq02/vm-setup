@@ -1,0 +1,2 @@
+#git config --global gpg.ssh.allowedSignersFile ~/.gitsigners
+tianq@vw#sign ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILSPoM/L6l2XaxFh8MC90AimjlnItfspdJK41+jc/4a5
